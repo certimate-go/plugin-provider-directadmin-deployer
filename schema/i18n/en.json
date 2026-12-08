@@ -1,0 +1,9 @@
+{
+  "plugin.directadmin.name": "DirectAdmin",
+  "plugin.directadmin.description": "Deploy a certificate to a DirectAdmin hosting domain.",
+  "plugin.directadmin.access.serverUrl": "Server URL",
+  "plugin.directadmin.access.username": "Username",
+  "plugin.directadmin.access.loginKey": "Login key or password",
+  "plugin.directadmin.access.allowInsecureConnections": "Skip TLS certificate verification",
+  "plugin.directadmin.deploy.domain": "Main domain"
+}

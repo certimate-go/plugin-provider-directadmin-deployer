@@ -1,0 +1,9 @@
+{
+  "plugin.directadmin.name": "DirectAdmin",
+  "plugin.directadmin.description": "将证书部署到 DirectAdmin 托管域名。",
+  "plugin.directadmin.access.serverUrl": "服务器 URL",
+  "plugin.directadmin.access.username": "用户名",
+  "plugin.directadmin.access.loginKey": "登录密钥或密码",
+  "plugin.directadmin.access.allowInsecureConnections": "跳过 TLS 证书验证",
+  "plugin.directadmin.deploy.domain": "主域名"
+}
