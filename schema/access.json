@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "directadmin",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "required": true,
+        "inputType": "url",
+        "labelKey": "plugin.directadmin.access.serverUrl"
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "required": true,
+        "labelKey": "plugin.directadmin.access.username"
+      },
+      {
+        "name": "loginKey",
+        "valueType": "secret",
+        "required": true,
+        "secret": true,
+        "labelKey": "plugin.directadmin.access.loginKey"
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "required": false,
+        "labelKey": "plugin.directadmin.access.allowInsecureConnections"
+      }
+    ]
+  }
+}

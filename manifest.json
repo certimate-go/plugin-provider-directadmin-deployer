@@ -1,0 +1,16 @@
+{
+  "access_provider_type": "directadmin",
+  "binary": "directadmin.exe",
+  "capability": "deploy",
+  "category": "website",
+  "description": "Deploy a certificate to a DirectAdmin hosting domain.",
+  "display_name_key": "plugin.directadmin.name",
+  "icon": "logo.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "provider_type": "directadmin",
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}

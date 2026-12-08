@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "directadmin",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "domain",
+        "valueType": "text",
+        "required": true,
+        "labelKey": "plugin.directadmin.deploy.domain"
+      }
+    ]
+  }
+}
